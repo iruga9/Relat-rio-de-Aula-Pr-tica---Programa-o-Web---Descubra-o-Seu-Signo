@@ -1,0 +1,140 @@
+/* =======================
+   Título principal
+   ======================= */
+.header-container {
+    text-align: center;
+    margin: 30px 0 20px 0;
+}
+
+.header-container h1 {
+    font-size: 3rem;
+    font-family: 'Arial Black', Arial, sans-serif;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    margin: 0;
+}
+
+/* =======================
+   Formulário
+   ======================= */
+.form-container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffffcc;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* =======================
+   Caixa de resultado
+   ======================= */
+.result-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    background: rgba(0,0,0,0.1);
+}
+
+.result-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* =======================
+   Símbolos
+   ======================= */
+.result-container h2::before {
+    margin-right: 8px;
+    font-size: 2rem;
+    vertical-align: middle;
+}
+
+.result-container p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+
+/* =======================
+   Cores e símbolos por signo
+   ======================= */
+.signo-aries { background: #FF6B6B; }
+.signo-aries h2::before { content: "♈ "; }
+
+.signo-touro { background: #4ECDC4; }
+.signo-touro h2::before { content: "♉ "; }
+
+.signo-gemeos { background: #FFD93D; color: #000; }
+.signo-gemeos h2::before { content: "♊ "; }
+
+.signo-cancer { background: #1A535C; }
+.signo-cancer h2::before { content: "♋ "; }
+
+.signo-leao { background: #FFA500; color: #000; }
+.signo-leao h2::before { content: "♌ "; }
+
+.signo-virgem { background: #6A0572; }
+.signo-virgem h2::before { content: "♍ "; }
+
+.signo-libra { background: #2E86AB; }
+.signo-libra h2::before { content: "♎ "; }
+
+.signo-escorpiao { background: #900C3F; }
+.signo-escorpiao h2::before { content: "♏ "; }
+
+.signo-sagitario { background: #FF5733; }
+.signo-sagitario h2::before { content: "♐ "; }
+
+.signo-capricornio { background: #34495E; }
+.signo-capricornio h2::before { content: "♑ "; }
+
+.signo-aquario { background: #00BFFF; color: #000; }
+.signo-aquario h2::before { content: "♒ "; }
+
+.signo-peixes { background: #20B2AA; }
+.signo-peixes h2::before { content: "♓ "; }
+
+/* =======================
+   Alertas
+   ======================= */
+.alert {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* =======================
+   Responsividade
+   ======================= */
+@media (max-width: 576px) {
+    .result-container, .form-container {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .result-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .result-container p {
+        font-size: 1rem;
+    }
+
+    .btn-back {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .header-container h1 {
+        font-size: 2rem;
+    }
+}
